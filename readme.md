@@ -29,7 +29,7 @@ Limitations \& Notes
 • Hosting Compatibility: Because this project executes server-side PHP code, it cannot be hosted on static-only platforms like GitHub Pages and requires a PHP-supported web server.
 
 
-
+[click to view](https://minshida-latheef.github.io/my-php-site/)
 License
 
 
